@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090909" />
+  <title>FLASH ROLEPLAY</title>
+  <meta name="description" content="FLASH ROLEPLAY — links oficiais e música." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="grid"></div>
+  <div class="orb orb-a"></div>
+  <div class="orb orb-b"></div>
+
+  <div id="enterScreen" class="enter-screen" role="button" tabindex="0" aria-label="Entrar no site">
+    <div class="enter-glow"></div>
+    <img src="assets/logo.png" alt="FLASH ROLEPLAY" class="enter-logo" />
+    <div class="enter-title">FLASH ROLEPLAY</div>
+    <div class="enter-button">CLIQUE PARA ENTRAR</div>
+    <div class="enter-note">A música começa após o primeiro clique</div>
+  </div>
+
+  <main id="app" class="app" aria-hidden="true">
+    <section class="hero">
+      <div class="logo-wrap" id="logoWrap">
+        <div class="logo-glow"></div>
+        <img src="assets/logo.png" alt="Logo FLASH ROLEPLAY" class="logo" />
+      </div>
+
+      <div class="eyebrow">BEM-VINDO AO</div>
+      <h1>FLASH <span>ROLEPLAY</span></h1>
+      <p class="subtitle">Entre na comunidade, acompanhe os conteúdos e fique por dentro de tudo.</p>
+
+      <nav class="socials" aria-label="Links oficiais">
+        <a class="social-card" href="https://discord.gg/XYvTV26XZU" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">◈</span>
+          <span><b>Discord</b><small>Entrar no servidor</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="social-card" href="https://www.tiktok.com/@flashrp01" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">♪</span>
+          <span><b>TikTok</b><small>@flashrp01</small></span>
+          <span class="arrow">↗</span>
+        </a>
+        <a class="social-card" href="https://www.youtube.com/@flashrp01" target="_blank" rel="noopener noreferrer">
+          <span class="social-icon">▶</span>
+          <span><b>YouTube</b><small>@flashrp01</small></span>
+          <span class="arrow">↗</span>
+        </a>
+      </nav>
+
+      <section class="player" aria-label="Player de música">
+        <div class="track-info">
+          <div class="cover-mini"><img src="assets/logo.png" alt="" /></div>
+          <div class="track-text">
+            <small>TOCANDO AGORA</small>
+            <strong id="trackName">Mente Barulhenta</strong>
+            <span id="trackArtist">MC IG, MC Lele JP</span>
+          </div>
+          <div class="equalizer" id="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+
+        <div class="progress-row">
+          <span id="currentTime">0:00</span>
+          <input id="progress" type="range" min="0" max="100" value="0" aria-label="Progresso da música" />
+          <span id="duration">0:00</span>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn" class="control-btn" aria-label="Música anterior">⏮</button>
+          <button id="playBtn" class="control-btn play" aria-label="Pausar ou tocar">⏸</button>
+          <button id="nextBtn" class="control-btn" aria-label="Próxima música">⏭</button>
+          <div class="volume-box">
+            <button id="muteBtn" class="control-btn volume-btn" aria-label="Ativar ou desativar som">🔊</button>
+            <input id="volume" type="range" min="0" max="1" step="0.01" value="0.45" aria-label="Volume" />
+          </div>
+        </div>
+      </section>
+
+      <footer>FLASH ROLEPLAY • Todos os links oficiais em um só lugar</footer>
+    </section>
+  </main>
+
+  <audio id="audio" preload="metadata"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
